@@ -14,6 +14,11 @@ All notable changes to this project will be documented in this file.
 
 - `addressable` bumped 2.9.2 → 2.10.0 for CVE-2026-141539.
 
+### Fixed
+
+- `bigdecimal` is now a runtime dependency so the packaged gem can load
+  Liquid on Ruby 3.4, where it is no longer a default gem.
+
 ### Changed
 
 - Development Ruby pin bumped to 3.4.13 (CVE-2026-132825);

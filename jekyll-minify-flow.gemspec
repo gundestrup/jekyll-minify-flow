@@ -34,6 +34,7 @@ Gem::Specification.new do |s|
   s.required_ruby_version = ">= 3.3.0", "< 3.5"
   s.files = Dir["lib/**/*", "README.md", "LICENSE", "LICENSE.MIT", "CHANGELOG.md"]
 
+  s.add_dependency "bigdecimal", ">= 3.1", "< 5.0"
   s.add_dependency "jekyll", ">= 4.4", "< 5.0"
   s.add_dependency "lightningcss", "~> 1.33"
   s.add_dependency "minify_html", "~> 0.18.1"
