@@ -57,11 +57,12 @@ jobs:
   semgrep:
     name: Semgrep security scan
     runs-on: ubuntu-latest
-    container:
-      image: semgrep/semgrep:1.183.0@sha256:2e45517a85e13a9cca14a2a00df6bb48affd66b8ebfae1b0991cd57578362fb0
     steps:
       - name: Check out repository
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Install Semgrep
+        run: pipx install semgrep==1.183.0
 
       - name: Run Semgrep security scan
         env:
